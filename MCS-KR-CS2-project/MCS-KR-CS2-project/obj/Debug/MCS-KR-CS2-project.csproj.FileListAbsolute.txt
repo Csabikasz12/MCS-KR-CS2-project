@@ -8,3 +8,13 @@ C:\Users\meszaroscsaba\Documents\Github2\MCS-KR-Kavegep-project\MCS-KR-CS2-proje
 C:\Users\meszaroscsaba\Documents\Github2\MCS-KR-Kavegep-project\MCS-KR-CS2-project\MCS-KR-CS2-project\obj\Debug\MCS-KR-CS2-project.csproj.CoreCompileInputs.cache
 C:\Users\meszaroscsaba\Documents\Github2\MCS-KR-Kavegep-project\MCS-KR-CS2-project\MCS-KR-CS2-project\obj\Debug\MCS-KR-CS2-project.exe
 C:\Users\meszaroscsaba\Documents\Github2\MCS-KR-Kavegep-project\MCS-KR-CS2-project\MCS-KR-CS2-project\obj\Debug\MCS-KR-CS2-project.pdb
+C:\Users\meszaroscsaba\Documents\Github2\MCS-KR-CS2-project\MCS-KR-CS2-project\MCS-KR-CS2-project\bin\Debug\MCS-KR-CS2-project.exe.config
+C:\Users\meszaroscsaba\Documents\Github2\MCS-KR-CS2-project\MCS-KR-CS2-project\MCS-KR-CS2-project\bin\Debug\MCS-KR-CS2-project.exe
+C:\Users\meszaroscsaba\Documents\Github2\MCS-KR-CS2-project\MCS-KR-CS2-project\MCS-KR-CS2-project\bin\Debug\MCS-KR-CS2-project.pdb
+C:\Users\meszaroscsaba\Documents\Github2\MCS-KR-CS2-project\MCS-KR-CS2-project\MCS-KR-CS2-project\obj\Debug\MCS-KR-CS2-project.csproj.AssemblyReference.cache
+C:\Users\meszaroscsaba\Documents\Github2\MCS-KR-CS2-project\MCS-KR-CS2-project\MCS-KR-CS2-project\obj\Debug\MCS_KR_CS2_project.Form1.resources
+C:\Users\meszaroscsaba\Documents\Github2\MCS-KR-CS2-project\MCS-KR-CS2-project\MCS-KR-CS2-project\obj\Debug\MCS_KR_CS2_project.Properties.Resources.resources
+C:\Users\meszaroscsaba\Documents\Github2\MCS-KR-CS2-project\MCS-KR-CS2-project\MCS-KR-CS2-project\obj\Debug\MCS-KR-CS2-project.csproj.GenerateResource.cache
+C:\Users\meszaroscsaba\Documents\Github2\MCS-KR-CS2-project\MCS-KR-CS2-project\MCS-KR-CS2-project\obj\Debug\MCS-KR-CS2-project.csproj.CoreCompileInputs.cache
+C:\Users\meszaroscsaba\Documents\Github2\MCS-KR-CS2-project\MCS-KR-CS2-project\MCS-KR-CS2-project\obj\Debug\MCS-KR-CS2-project.exe
+C:\Users\meszaroscsaba\Documents\Github2\MCS-KR-CS2-project\MCS-KR-CS2-project\MCS-KR-CS2-project\obj\Debug\MCS-KR-CS2-project.pdb
