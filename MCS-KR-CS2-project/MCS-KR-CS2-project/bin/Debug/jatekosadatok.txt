@@ -1,0 +1,154 @@
+﻿RANGLISTA - ÉLETERŐ alapján
+1. device | Életerő: 96 | Kill: 32 | XP: 1892273
+2. donk | Életerő: 89 | Kill: 20 | XP: 13386443
+3. apEX | Életerő: 73 | Kill: 36 | XP: 581535
+4. ZywOo | Életerő: 61 | Kill: 22 | XP: 10976951
+5. NiKo | Életerő: 35 | Kill: 36 | XP: 2405837
+6. jL | Életerő: 27 | Kill: 29 | XP: 2963581
+7. broky | Életerő: 19 | Kill: 37 | XP: 4474338
+8. B1T | Életerő: 19 | Kill: 9 | XP: 8550980
+
+RANGLISTA - KILL alapján
+1. broky | Életerő: 19 | Kill: 37 | XP: 4474338
+2. NiKo | Életerő: 35 | Kill: 36 | XP: 2405837
+3. apEX | Életerő: 73 | Kill: 36 | XP: 581535
+4. device | Életerő: 96 | Kill: 32 | XP: 1892273
+5. jL | Életerő: 27 | Kill: 29 | XP: 2963581
+6. ZywOo | Életerő: 61 | Kill: 22 | XP: 10976951
+7. donk | Életerő: 89 | Kill: 20 | XP: 13386443
+8. B1T | Életerő: 19 | Kill: 9 | XP: 8550980
+
+RANGLISTA - XP alapján
+1. donk | Életerő: 89 | Kill: 20 | XP: 13386443
+2. ZywOo | Életerő: 61 | Kill: 22 | XP: 10976951
+3. B1T | Életerő: 19 | Kill: 9 | XP: 8550980
+4. broky | Életerő: 19 | Kill: 37 | XP: 4474338
+5. jL | Életerő: 27 | Kill: 29 | XP: 2963581
+6. NiKo | Életerő: 35 | Kill: 36 | XP: 2405837
+7. device | Életerő: 96 | Kill: 32 | XP: 1892273
+8. apEX | Életerő: 73 | Kill: 36 | XP: 581535
+
+JÁTÉKOSADATOK
+
+Játékosnév: ZywOo
+Szint: 138
+Életerő: 61
+Pajzs: 11
+Kill: 22
+XP: 10976951
+Fegyver/Lőszer:
+  AWP Dragon Lore 3/5
+  Glock-18 Fully Tuned 6/20
+  Butterfly Knife Lore
+  Hedge Maze
+Itemek:
+  Molotov
+
+Játékosnév: B1T
+Szint: 107
+Életerő: 19
+Pajzs: 47
+Kill: 9
+XP: 8550980
+Fegyver/Lőszer:
+  AK-47 Inheritance 12/30
+  USP-S Kill Confirmed 1/12
+  Butterfly Knife Gamma Doppler
+  Ultra Violent
+Itemek:
+  Molotov
+  HE Grenade
+
+Játékosnév: apEX
+Szint: 8
+Életerő: 73
+Pajzs: 27
+Kill: 36
+XP: 581535
+Fegyver/Lőszer:
+  M4A1-S Fade 8/20
+  USP-S Kill Confirmed 12/12
+  StatTrak Skeleton Knife Doppler Ruby
+  Ultra Violent
+Itemek:
+  HE Grenade
+  Molotov
+  HE Grenade
+  Flashbang
+
+Játékosnév: donk
+Szint: 168
+Életerő: 89
+Pajzs: 18
+Kill: 20
+XP: 13386443
+Fegyver/Lőszer:
+  M4A1-S Fade 6/20
+  Glock-18 Gamma Doppler Emerald 14/20
+  StatTrak Skeleton Knife Doppler Ruby
+  Lime Polycam
+Itemek:
+  Molotov
+  Smoke Grenade
+
+Játékosnév: NiKo
+Szint: 31
+Életerő: 35
+Pajzs: 26
+Kill: 36
+XP: 2405837
+Fegyver/Lőszer:
+  AK-47 Wild Lotus 8/30
+  Glock-18 Gamma Doppler Emerald 3/20
+  Butterfly Knife Lore
+  Pandora's Box
+Itemek:
+  Flashbang
+
+Játékosnév: device
+Szint: 24
+Életerő: 96
+Pajzs: 83
+Kill: 32
+XP: 1892273
+Fegyver/Lőszer:
+  M4A1-S Knight 17/20
+  Glock-18 Fade 11/20
+  Butterfly Knife Doppler Sapphire
+  Hedge Maze
+Itemek:
+  HE Grenade
+  Molotov
+  HE Grenade
+  Smoke Grenade
+
+Játékosnév: broky
+Szint: 56
+Életerő: 19
+Pajzs: 62
+Kill: 37
+XP: 4474338
+Fegyver/Lőszer:
+  M4A1-S Fade 12/20
+  Glock-18 Candy Apple 15/20
+  Butterfly Knife Doppler Black Pearl
+  Lime Polycam
+Itemek:
+  Smoke Grenade
+
+Játékosnév: jL
+Szint: 38
+Életerő: 27
+Pajzs: 3
+Kill: 29
+XP: 2963581
+Fegyver/Lőszer:
+  M4A1-S Printstream 14/20
+  Glock-18 Candy Apple 3/20
+  Butterfly Knife Lore
+  Vice
+Itemek:
+  Molotov
+  HE Grenade
+  Flashbang
+  Flashbang
