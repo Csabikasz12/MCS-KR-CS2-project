@@ -17,7 +17,9 @@ namespace MCS_KR_CS2_project
             InitializeComponent();
         }
 
-        
+        private void pnlOldalFegyverek_Paint(object sender, PaintEventArgs e)
+        {
 
+        }
     }
 }
