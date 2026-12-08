@@ -214,6 +214,7 @@ namespace MCS_KR_CS2_project
         }
 
         // Új itemet (gránátot) ad a játékosnak. Egyszerre max. 4 itemje lehet.
+        // Mint a valódi játékban: minden gránátból csak 1 lehet nála, a Flashbangből 2.
         Targy ItemHozzaad(Jatekos j)
         {
             if (j.Itemek.Count >= 4)
@@ -221,10 +222,35 @@ namespace MCS_KR_CS2_project
                 return null;
             }
 
-            Targy minta = itemLista[rnd.Next(0, itemLista.Length)];
-            Targy uj = new Targy(minta.Nev, minta.Kep, 0);
-            j.Itemek.Add(uj);
-            return uj;
+            // addig sorsolunk, amíg olyan gránátot nem kapunk, amiből még lehet nála
+            while (true)
+            {
+                Targy minta = itemLista[rnd.Next(0, itemLista.Length)];
+
+                // hány ilyen gránátja van már
+                int darab = 0;
+                for (int i = 0; i < j.Itemek.Count; i++)
+                {
+                    if (j.Itemek[i].Nev == minta.Nev)
+                    {
+                        darab++;
+                    }
+                }
+
+                // a Flashbangből 2 lehet, a többiből csak 1
+                int limit = 1;
+                if (minta.Nev == "Flashbang")
+                {
+                    limit = 2;
+                }
+
+                if (darab < limit)
+                {
+                    Targy uj = new Targy(minta.Nev, minta.Kep, 0);
+                    j.Itemek.Add(uj);
+                    return uj;
+                }
+            }
         }
 
         // Az érték, ami szerint rangsorolunk: 1 = életerő, 2 = kill, 3 = XP
