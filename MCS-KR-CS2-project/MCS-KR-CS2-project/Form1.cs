@@ -87,7 +87,7 @@ namespace MCS_KR_CS2_project
         int oldal = 0;          // 0 = adatok, 1 = fegyverek, 2 = itemek, 3 = ranglista
         int rangMod = 3;        // 1 = életerő, 2 = kill, 3 = XP szerinti ranglista
 
-        // a Designerben megrajzolt elemek tömbökbe szedve, hogy ciklussal lehessen őket kezelni
+        // a Designerben megrajzolt elemek tömbökbe szedve, hogy ciklussal lehessen őket kezelni(ciklust csak tömbbel lehet írni, ezért berakjuk őket egy tömbbe (a konstruktorban).)
         Button[] menuGombok;
         Panel[] menuCsikok;
         Panel[] oldalak;

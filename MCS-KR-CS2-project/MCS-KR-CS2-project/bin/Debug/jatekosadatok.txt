@@ -1,155 +1,153 @@
 ﻿RANGLISTA - ÉLETERŐ alapján
-1. sh1ro | Életerő: 94 | Kill: 42 | XP: 15554564
-2. Jimpphat | Életerő: 83 | Kill: 42 | XP: 15734095
-3. m0NESY | Életerő: 83 | Kill: 18 | XP: 6247775
-4. donk | Életerő: 72 | Kill: 47 | XP: 13441503
-5. Twistzz | Életerő: 70 | Kill: 36 | XP: 2045661
-6. NAF | Életerő: 63 | Kill: 16 | XP: 13800307
-7. jL | Életerő: 32 | Kill: 16 | XP: 7915615
-8. device | Életerő: 10 | Kill: 31 | XP: 797475
+1. sh1ro | Életerő: 97 | Kill: 28 | XP: 5985619
+2. NAF | Életerő: 80 | Kill: 18 | XP: 5244268
+3. ropz | Életerő: 78 | Kill: 20 | XP: 3368266
+4. donk | Életerő: 61 | Kill: 18 | XP: 14512319
+5. apEX | Életerő: 50 | Kill: 2 | XP: 8323415
+6. B1T | Életerő: 28 | Kill: 0 | XP: 4823736
+7. Jimpphat | Életerő: 15 | Kill: 19 | XP: 595149
+8. Twistzz | Életerő: 6 | Kill: 22 | XP: 5429335
 
 RANGLISTA - KILL alapján
-1. donk | Életerő: 72 | Kill: 47 | XP: 13441503
-2. Jimpphat | Életerő: 83 | Kill: 42 | XP: 15734095
-3. sh1ro | Életerő: 94 | Kill: 42 | XP: 15554564
-4. Twistzz | Életerő: 70 | Kill: 36 | XP: 2045661
-5. device | Életerő: 10 | Kill: 31 | XP: 797475
-6. m0NESY | Életerő: 83 | Kill: 18 | XP: 6247775
-7. jL | Életerő: 32 | Kill: 16 | XP: 7915615
-8. NAF | Életerő: 63 | Kill: 16 | XP: 13800307
+1. sh1ro | Életerő: 97 | Kill: 28 | XP: 5985619
+2. Twistzz | Életerő: 6 | Kill: 22 | XP: 5429335
+3. ropz | Életerő: 78 | Kill: 20 | XP: 3368266
+4. Jimpphat | Életerő: 15 | Kill: 19 | XP: 595149
+5. donk | Életerő: 61 | Kill: 18 | XP: 14512319
+6. NAF | Életerő: 80 | Kill: 18 | XP: 5244268
+7. apEX | Életerő: 50 | Kill: 2 | XP: 8323415
+8. B1T | Életerő: 28 | Kill: 0 | XP: 4823736
 
 RANGLISTA - XP alapján
-1. Jimpphat | Életerő: 83 | Kill: 42 | XP: 15734095
-2. sh1ro | Életerő: 94 | Kill: 42 | XP: 15554564
-3. NAF | Életerő: 63 | Kill: 16 | XP: 13800307
-4. donk | Életerő: 72 | Kill: 47 | XP: 13441503
-5. jL | Életerő: 32 | Kill: 16 | XP: 7915615
-6. m0NESY | Életerő: 83 | Kill: 18 | XP: 6247775
-7. Twistzz | Életerő: 70 | Kill: 36 | XP: 2045661
-8. device | Életerő: 10 | Kill: 31 | XP: 797475
+1. donk | Életerő: 61 | Kill: 18 | XP: 14512319
+2. apEX | Életerő: 50 | Kill: 2 | XP: 8323415
+3. sh1ro | Életerő: 97 | Kill: 28 | XP: 5985619
+4. Twistzz | Életerő: 6 | Kill: 22 | XP: 5429335
+5. NAF | Életerő: 80 | Kill: 18 | XP: 5244268
+6. B1T | Életerő: 28 | Kill: 0 | XP: 4823736
+7. ropz | Életerő: 78 | Kill: 20 | XP: 3368266
+8. Jimpphat | Életerő: 15 | Kill: 19 | XP: 595149
 
 JÁTÉKOSADATOK
 
-Játékosnév: NAF
-Szint: 173
-Életerő: 63
-Pajzs: 85
-Kill: 16
-XP: 13800307
+Játékosnév: Twistzz
+Szint: 68
+Életerő: 6
+Pajzs: 13
+Kill: 22
+XP: 5429335
 Fegyver/Lőszer:
-  AK-47 Case Hardened 14/30
-  Glock-18 Fade 5/20
-  Butterfly Knife Doppler Black Pearl
-  Crimson Kimono
-Itemek:
-  Smoke Grenade
-  Flashbang
-
-Játékosnév: device
-Szint: 10
-Életerő: 10
-Pajzs: 27
-Kill: 31
-XP: 797475
-Fegyver/Lőszer:
-  AWP Dragon Lore 2/5
-  Desert Eagle Blaze 6/7
-  Butterfly Knife Doppler Black Pearl
-  Ultra Violent
-Itemek:
-  Molotov
-  Flashbang
-  HE Grenade
-
-Játékosnév: jL
-Szint: 99
-Életerő: 32
-Pajzs: 75
-Kill: 16
-XP: 7915615
-Fegyver/Lőszer:
-  AK-47 Inheritance 4/30
-  Desert Eagle Blaze 3/7
-  Karambit Doppler Sapphire
+  M4A1-S Printstream 11/20
+  Glock-18 Candy Apple 14/20
+  Karambit Case Hardened Blue Gem
   Crimson Web
 Itemek:
-  Molotov
-
-Játékosnév: Twistzz
-Szint: 26
-Életerő: 70
-Pajzs: 78
-Kill: 36
-XP: 2045661
-Fegyver/Lőszer:
-  M4A1-S Printstream 19/20
-  Glock-18 Fully Tuned 17/20
-  Butterfly Knife Doppler Black Pearl
-  Ultra Violent
-Itemek:
   Smoke Grenade
-  Molotov
-  HE Grenade
-  Flashbang
 
-Játékosnév: m0NESY
-Szint: 79
-Életerő: 83
-Pajzs: 45
+Játékosnév: NAF
+Szint: 66
+Életerő: 80
+Pajzs: 44
 Kill: 18
-XP: 6247775
+XP: 5244268
 Fegyver/Lőszer:
-  AK-47 Case Hardened 28/30
-  Glock-18 Candy Apple 15/20
-  Butterfly Knife Doppler Black Pearl
-  Pillow Punchers
+  M4A1-S Knight 0/20
+  Glock-18 Fade 5/20
+  Butterfly Knife Doppler Sapphire
+  Crimson Web
 Itemek:
-  Molotov
+  HE Grenade
 
 Játékosnév: donk
-Szint: 169
-Életerő: 72
-Pajzs: 3
-Kill: 47
-XP: 13441503
+Szint: 182
+Életerő: 61
+Pajzs: 14
+Kill: 18
+XP: 14512319
 Fegyver/Lőszer:
-  M4A1-S Fade 14/20
-  Desert Eagle Blaze 1/7
-  Butterfly Knife Doppler Black Pearl
-  Crimson Web
+  AK-47 Inheritance 27/30
+  Desert Eagle Blaze 6/7
+  Butterfly Knife Gamma Doppler
+  Lime Polycam
 Itemek:
+  Molotov
   Smoke Grenade
   HE Grenade
+
+Játékosnév: B1T
+Szint: 61
+Életerő: 28
+Pajzs: 54
+Kill: 0
+XP: 4823736
+Fegyver/Lőszer:
+  AK-47 Wild Lotus 22/30
+  Glock-18 Fully Tuned 12/20
+  Butterfly Knife Gamma Doppler
+  Pandora's Box
+Itemek:
+  Smoke Grenade
+
+Játékosnév: ropz
+Szint: 43
+Életerő: 78
+Pajzs: 27
+Kill: 20
+XP: 3368266
+Fegyver/Lőszer:
+  AK-47 Case Hardened 28/30
+  Desert Eagle Blaze 5/7
+  Butterfly Knife Doppler Sapphire
+  Ultra Violent
+Itemek:
+  Flashbang
   Molotov
+  Smoke Grenade
 
 Játékosnév: Jimpphat
-Szint: 197
-Életerő: 83
-Pajzs: 23
-Kill: 42
-XP: 15734095
+Szint: 8
+Életerő: 15
+Pajzs: 68
+Kill: 19
+XP: 595149
 Fegyver/Lőszer:
-  AK-47 Wild Lotus 21/30
-  USP-S Printstream 8/12
+  AWP Dragon Lore 3/5
+  Glock-18 Gamma Doppler Emerald 18/20
   Butterfly Knife Doppler Black Pearl
-  Crimson Web
+  Vice
 Itemek:
+  Molotov
   Flashbang
   HE Grenade
   Flashbang
 
 Játékosnév: sh1ro
-Szint: 195
-Életerő: 94
-Pajzs: 35
-Kill: 42
-XP: 15554564
+Szint: 75
+Életerő: 97
+Pajzs: 51
+Kill: 28
+XP: 5985619
 Fegyver/Lőszer:
-  M4A1-S Printstream 11/20
-  USP-S Printstream 8/12
-  StatTrak Skeleton Knife Doppler Ruby
-  Crimson Kimono
+  AK-47 Inheritance 23/30
+  Glock-18 Fully Tuned 2/20
+  Karambit Gamma Doppler Emerald
+  Ultra Violent
 Itemek:
-  Flashbang
+  HE Grenade
   Molotov
+  Smoke Grenade
+  Flashbang
+
+Játékosnév: apEX
+Szint: 105
+Életerő: 50
+Pajzs: 19
+Kill: 2
+XP: 8323415
+Fegyver/Lőszer:
+  AK-47 Inheritance 4/30
+  Glock-18 Fade 10/20
+  Butterfly Knife Doppler Sapphire
+  Vice
+Itemek:
   HE Grenade
