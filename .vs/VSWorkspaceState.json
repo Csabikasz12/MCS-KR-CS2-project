@@ -1,8 +1,9 @@
 {
   "ExpandedNodes": [
     "",
-    "\\MCS-KR-CS2-project"
+    "\\MCS-KR-CS2-project",
+    "\\MCS-KR-CS2-project\\MCS-KR-CS2-project"
   ],
-  "SelectedNode": "\\MCS-KR-CS2-project\\MCS-KR-CS2-project.slnx",
+  "SelectedNode": "\\MCS-KR-CS2-project\\MCS-KR-CS2-project\\Form1.cs",
   "PreviewInSolutionExplorer": false
 }

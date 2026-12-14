@@ -307,6 +307,7 @@ namespace MCS_KR_CS2_project
         // ---------------------------------------------------------------
 
         // Egy panelen belül megkeresi azt az elemet, aminek a Tag-je megegyezik a megadottal
+        //Hogy ne kelljen 4-szer ugyanazt a kódot leírni, minden elemnek adtunk egy Tag címkét (nev, kep, loszer...), és a Keres függvény ez alapján találja meg:
         Control Keres(Control szulo, string tag)
         {
             foreach (Control c in szulo.Controls)
